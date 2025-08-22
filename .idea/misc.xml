@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_auto_completion_attribute.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_auto_completion_element.xml" value="0.1" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_auto_completion_function.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_auto_completion_variable.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_copy.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_cut.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_handle_drop.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_paste.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/drawable/ic_select_all.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/layout/layout_code_auto_completion_panel_item.xml" value="0.4466666666666667" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/layout/layout_symbol_table_panel.xml" value="0.5" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/layout/layout_symbol_table_panel_item.xml" value="0.4466666666666667" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuCodeEditor/src/main/res/layout/layout_tool_options_panel_item.xml" value="0.3333333333333333" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/MuColorPickerView/src/main/res/layout/layout_colorpicker.xml" value="0.28615384615384615" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/QuickCodeEditor/src/main/res/drawable/ic_handle_drop.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/QuickCodeEditor/src/main/res/drawable/ic_handle_drop_left.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/QuickCodeEditor/src/main/res/drawable/ic_handle_drop_right.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/QuickCodeEditor/src/main/res/drawable/ic_tag.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/QuickCodeEditor/src/main/res/drawable/ic_tag_f.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/QuickCodeEditor/src/main/res/layout/layout_code_auto_completion_panel_item.xml" value="0.1" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/drawable/ic_launcher_background.xml" value="0.13999999999999999" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/drawable/ic_redo.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/drawable/ic_undo.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/drawable/ic_up.xml" value="0.165" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/drawable/ic_vertical_more.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/layout/activity_crash_handler.xml" value="0.15572916666666667" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/layout/activity_file_selector.xml" value="0.22" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/layout/activity_main.xml" value="0.16666666666666666" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/layout/activity_splash.xml" value="0.15572916666666667" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/layout/layout_file_selector.xml" value="0.3333333333333333" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/menu/activity_main.xml" value="0.1" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/menu/activity_selector.xml" value="0.15572916666666667" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/menu/options.xml" value="0.1" />
+        <entry key="..\:/AndroidProjects/MuCodeEditorExample/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" value="0.1" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/QuickCodeEditor/src/main/res/drawable/ic_more.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/QuickCodeEditor/src/main/res/drawable/ic_tag.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/QuickCodeEditor/src/main/res/drawable/ic_tag_f.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/QuickCodeEditor/src/main/res/drawable/ic_tag_k.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/QuickCodeEditor/src/main/res/drawable/ic_tag_v.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/app/src/main/res/drawable/ic_android_black_24dp.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/app/src/main/res/drawable/ic_launcher_background.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/app/src/main/res/layout/activity_main.xml" value="0.15677083333333333" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" value="0.166" />
+        <entry key="..\:/AndroidProjects/QuickCodeEditorTest/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" value="0.166" />
+      </map>
+    </option>
+  </component>
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="ms-21" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

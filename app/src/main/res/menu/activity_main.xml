@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (c) 2022-2025 mucute-qwq
+  ~
+  ~ CN:
+  ~ 作者：mucute-qwq (一剪沐橙)
+  ~ Github 主页：https://github.com/mucute-qwq
+  ~
+  ~ 你可以免费使用、商用以下代码，也可以基于以下代码做出修改，但是必须在你的项目中标注出处
+  ~ 例如：在你 APP 的设置中添加 “关于编辑器” 一栏，其中标注作者以及此编辑器的 Github 主页
+  ~
+  ~ 此代码使用 MPL 2.0 开源许可证，你必须标注作者信息
+  ~ 若你要修改文件，请勿删除此注释
+  ~
+  ~ EN:
+  ~ Author: mucute-qwq (一剪沐橙)
+  ~ Github Homepage: https://github.com/mucute-qwq
+  ~
+  ~ You can use the following code for free, commercial use, or make modifications based on the following code, but you must mark the source in your project.
+  ~ For example: add an "About Editor" column in your app's settings, which identifies the author and the Github home page of this editor.
+  ~
+  ~ This code uses the MPL 2.0 open source license, you must mark the author information
+  ~ Do not delete this comment if you want to modify the file.
+  ~
+  -->
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <item
+        android:id="@+id/undo"
+        android:icon="@drawable/ic_undo"
+        android:title="回退"
+        app:showAsAction="always"
+        tools:ignore="HardcodedText" />
+
+    <item
+        android:id="@+id/redo"
+        android:icon="@drawable/ic_redo"
+        android:title="撤销"
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction,HardcodedText" />
+
+    <item
+        android:id="@+id/more"
+        android:icon="@drawable/ic_vertical_more"
+        android:title="更多选项"
+        app:showAsAction="always"
+        tools:ignore="HardcodedText,UnusedAttribute">
+        <menu>
+
+            <item
+                android:id="@+id/open"
+                android:title="打开文件" />
+
+            <item
+                android:id="@+id/save"
+                android:title="保存文件" />
+
+            <item
+                android:id="@+id/close"
+                android:title="关闭文件" />
+
+            <item android:title="语言">
+
+                <menu>
+
+                    <item
+                        android:id="@+id/select_language_es"
+                        android:title="EcmaScript"
+                        app:showAsAction="never" />
+
+                    <item
+                        android:id="@+id/select_language_html"
+                        android:title="Html"
+                        app:showAsAction="never" />
+
+                    <item
+                        android:id="@+id/select_language_css"
+                        android:title="Css"
+                        app:showAsAction="never" />
+
+                </menu>
+
+            </item>
+
+            <item
+                android:id="@+id/colorPicker"
+                android:title="颜色选择器"
+                app:showAsAction="never" />
+
+            <item
+                android:id="@+id/theme"
+                android:title="主题"
+                app:showAsAction="never">
+
+                <menu>
+
+                    <item
+                        android:title="浅色主题"
+                        app:showAsAction="never"
+                        android:id="@+id/daytime"/>
+
+                    <item
+                        android:title="深色主题"
+                        app:showAsAction="never"
+                        android:id="@+id/dark"/>
+
+                </menu>
+
+            </item>
+
+        </menu>
+    </item>
+
+</menu>
