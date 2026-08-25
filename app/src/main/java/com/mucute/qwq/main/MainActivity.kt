@@ -211,7 +211,7 @@ class MainActivity : BaseActivity() {
             return
         }
         CoroutineScope(Dispatchers.IO).launch {
-            addText("test/main.js", editor)
+            addText("test/main_js", editor)
         }
     }
 
@@ -221,7 +221,7 @@ class MainActivity : BaseActivity() {
             return
         }
         CoroutineScope(Dispatchers.IO).launch {
-            addText("test/index.html", editor)
+            addText("test/index_html", editor)
         }
     }
 
@@ -231,7 +231,7 @@ class MainActivity : BaseActivity() {
             return
         }
         CoroutineScope(Dispatchers.IO).launch {
-            addText("test/style.css", editor)
+            addText("test/style_css", editor)
         }
     }
 
